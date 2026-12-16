@@ -1,6 +1,13 @@
 {
   "cards": [
     {
+      "Title": "💸 VaultFlow AI — Smart Expense & Cash Flow Tracker",
+      "img": "./assets/images/projects/vaultflow.png",
+      "text": "Full-stack AI-powered expense tracker with Google authentication, analytics tracking, and automated transaction syncing.",
+      "category": "net",
+      "link": "https://vaultflowai.vercel.app/"
+    },
+    {
       "Title": "🛒 SmartBazaar: Digital Supermarket Platform",
       "img": "./assets/images/projects/SmartBazaar.png",
       "text": "Full-stack e-commerce system featuring role-based admin security, real-time dynamic cart operations, and automated inventory management",
